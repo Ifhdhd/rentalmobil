@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raja Rental Mobil</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }body {
+  background: #0f0f0f;
+  color: white;
+}
+
+header {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+  url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1600&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero {
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 22px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 32px;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+section {
+  padding: 80px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 40px;
+  color: #ffd700;
+  margin-bottom: 50px;
+}
+
+.cars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: #1a1a1a;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.price {
+  color: #25D366;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.features {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.feature-box {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #111;
+  color: #aaa;
+}
+
+.floating-wa {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  z-index: 999;
+}
+
+@media(max-width:768px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+}
+
+  </style>
+</head>
+<body><header>
+  <div class="hero">
+    <h1>RAJA RENTAL MOBIL</h1>
+    <p>
+      Rental Mobil Murah & Premium<br>
+      Lepas Kunci • Driver • Antar Jemput 24 Jam
+    </p><a href="https://wa.me/6285156441039?text=Halo+saya+mau+booking+mobil" class="btn" target="_blank">
+  Chat WhatsApp
+</a>
+
+  </div>
+</header><section>
+  <h2 class="section-title">Mobil Tersedia</h2>  <div class="cars"><div class="card">
+  <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?q=80&w=1200&auto=format&fit=crop">
+  <div class="card-content">
+    <h3>Toyota Avanza</h3>
+    <div class="price">Rp350K / Hari</div>
+    <p>Mobil keluarga nyaman & irit.</p>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=1200&auto=format&fit=crop">
+  <div class="card-content">
+    <h3>Innova Reborn</h3>
+    <div class="price">Rp550K / Hari</div>
+    <p>Cocok untuk perjalanan jauh & premium.</p>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?q=80&w=1200&auto=format&fit=crop">
+  <div class="card-content">
+    <h3>Honda Brio</h3>
+    <div class="price">Rp300K / Hari</div>
+    <p>Mobil stylish & hemat bahan bakar.</p>
+  </div>
+</div>
+
+  </div>
+</section><section>
+  <h2 class="section-title">Kenapa Pilih Kami?</h2>  <div class="features">
+    <div class="feature-box">
+      <h3>24 Jam</h3>
+      <p>Siap melayani kapan saja.</p>
+    </div><div class="feature-box">
+  <h3>Harga Murah</h3>
+  <p>Harga bersahabat & transparan.</p>
+</div>
+
+<div class="feature-box">
+  <h3>Mobil Bersih</h3>
+  <p>Selalu dirawat & wangi.</p>
+</div>
+
+<div class="feature-box">
+  <h3>Fast Response</h3>
+  <p>Admin cepat membalas WhatsApp.</p>
+</div>
+
+  </div>
+</section><footer>
+  © 2026 Raja Rental Mobil - All Rights Reserved
+</footer><a class="floating-wa" href="https://wa.me/6285156441039?text=Halo+saya+mau+booking+mobil" target="_blank">
+  ☎
+</a></body>
+</html>
